@@ -74,7 +74,7 @@ import {
 } from "../external-content-mutations";
 
 const invalidPasteDataMessage =
-  "Could not paste Webstudio instance data. The clipboard data appears to be incomplete or invalid.";
+  "Could not paste Sapienic Studio instance data. The clipboard data appears to be incomplete or invalid.";
 
 const getTreeData = async (
   instanceSelector: InstanceSelector,

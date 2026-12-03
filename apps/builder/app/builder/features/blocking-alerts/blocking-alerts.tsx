@@ -25,7 +25,7 @@ const useTooSmallMessage = () => {
     const message =
       window.innerWidth >= minWidth
         ? undefined
-        : `Your browser window is too small. Resize your browser to at least ${minWidth}px wide to continue building with Webstudio.`;
+        : `Your browser window is too small. Resize your browser to at least ${minWidth}px wide to continue building with Sapienic Studio.`;
     setMessage(message);
   };
 

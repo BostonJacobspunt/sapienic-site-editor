@@ -1,52 +1,36 @@
-import {
-  ContentIcon,
-  DiscordIcon,
-  YoutubeIcon,
-  XLogoIcon,
-  BlueskyIcon,
-  FacebookIcon,
-  LinkedinIcon,
-  RedditIcon,
-} from "@webstudio-is/icons";
+import { ContentIcon } from "@webstudio-is/icons";
 
-export const socialLinks = [
-  { label: "X", url: "https://x.com/getwebstudio", icon: <XLogoIcon /> },
-  {
-    label: "Bluesky",
-    url: "https://bsky.app/profile/webstudio.is",
-    icon: <BlueskyIcon />,
-  },
-  {
-    label: "Facebook",
-    url: "https://www.facebook.com/webstudiois",
-    icon: <FacebookIcon />,
-  },
-  {
-    label: "LinkedIn",
-    url: "https://www.linkedin.com/company/getwebstudio/",
-    icon: <LinkedinIcon />,
-  },
-  {
-    label: "Reddit",
-    url: "https://www.reddit.com/r/webstudio/",
-    icon: <RedditIcon />,
-  },
-] as const;
+import type { ReactNode } from "react";
+
+// Webstudio's own social accounts are not linked from Sapienic Studio.
+export const socialLinks: readonly {
+  label: string;
+  url: string;
+  icon: ReactNode;
+}[] = [];
+
+/**
+ * Sapienic Studio is a modified version of Webstudio, licensed under the GNU
+ * AGPL v3 or later. "Source code" offers every user the Corresponding Source
+ * (AGPL section 13): keep it in this menu, visible, whatever else changes.
+ */
+export const sourceCodeUrl =
+  "https://github.com/BostonJacobspunt/sapienic-site-editor";
 
 export const help = [
   {
-    label: "Video tutorials",
-    url: "https://wstd.us/101",
-    icon: <YoutubeIcon />,
-  },
-  {
-    label: "Docs",
+    label: "Editor docs (Webstudio)",
     url: "https://docs.webstudio.is/",
     icon: <ContentIcon />,
   },
   {
-    label: "Community",
-    url: "https://wstd.us/community",
-    icon: <DiscordIcon />,
+    label: "Source code",
+    url: sourceCodeUrl,
+    icon: <ContentIcon />,
+  },
+  {
+    label: "About and licence",
+    url: `${sourceCodeUrl}/blob/sapienic-studio/NOTICE.md`,
+    icon: <ContentIcon />,
   },
 ] as const;

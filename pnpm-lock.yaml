@@ -21,7 +21,7 @@ patchedDependencies:
     hash: 5y6bqj6dymxto7bikr5opyo7lm
     path: patches/@radix-ui__react-scroll-area@1.0.5.patch
   '@remix-run/dev':
-    hash: yortwzoeu3uj2blmdikhhw5byy
+    hash: 4cpebjvkil5m2zmlrzdosvcmcu
     path: patches/@remix-run__dev.patch
   '@stitches/react@1.3.1-1':
     hash: knml42mpr6mlzseo3d6gjljiq4
@@ -243,7 +243,7 @@ importers:
         version: 66.6.8
       '@vercel/remix':
         specifier: 2.15.3
-        version: 2.15.3(@remix-run/dev@2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0))(@remix-run/node@2.16.5(typescript@7.0.2))(@remix-run/server-runtime@2.16.5(typescript@7.0.2))(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)
+        version: 2.15.3(@remix-run/dev@2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0))(@remix-run/node@2.16.5(typescript@7.0.2))(@remix-run/server-runtime@2.16.5(typescript@7.0.2))(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)
       '@webstudio-is/asset-uploader':
         specifier: workspace:*
         version: link:../../packages/asset-uploader
@@ -319,9 +319,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -487,7 +484,7 @@ importers:
         version: 1.50.1
       '@remix-run/dev':
         specifier: ^2.16.5
-        version: 2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0)
+        version: 2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0)
       '@types/debug':
         specifier: ^4.1.12
         version: 4.1.12
@@ -581,9 +578,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -663,9 +657,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -751,9 +742,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -833,9 +821,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -900,9 +885,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -967,9 +949,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -1027,7 +1006,7 @@ importers:
         version: 2.16.5(@cloudflare/workers-types@4.20240701.0)(typescript@7.0.2)
       '@remix-run/dev':
         specifier: 2.16.5
-        version: 2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0(@cloudflare/workers-types@4.20240701.0))(yaml@2.9.0)
+        version: 2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0(@cloudflare/workers-types@4.20240701.0))(yaml@2.9.0)
       '@remix-run/node':
         specifier: 2.16.5
         version: 2.16.5(typescript@7.0.2)
@@ -1052,9 +1031,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -1146,9 +1122,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../../packages/sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../../packages/sdk-components-react
@@ -1413,7 +1386,7 @@ importers:
         version: 2.16.5(@cloudflare/workers-types@4.20240701.0)(typescript@7.0.2)
       '@remix-run/dev':
         specifier: ^2.16.5
-        version: 2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@7.1.12(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0)(yaml@2.9.0)
+        version: 2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@7.1.12(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0)(yaml@2.9.0)
       '@remix-run/node':
         specifier: ^2.16.5
         version: 2.16.5(typescript@7.0.2)
@@ -1480,9 +1453,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../sdk-components-react
@@ -2707,85 +2677,6 @@ importers:
         specifier: ^3.1.2
         version: 3.1.2(@types/debug@4.1.12)(@types/node@22.13.10)(@vitest/browser@3.1.2)(jiti@2.4.2)(jsdom@20.0.3)(lightningcss@1.31.1)(msw@2.13.2(@types/node@22.13.10)(typescript@7.0.2))(tsx@4.19.3)(yaml@2.9.0)
 
-  packages/sdk-components-animation:
-    dependencies:
-      '@webstudio-is/css-engine':
-        specifier: workspace:*
-        version: link:../css-engine
-      '@webstudio-is/icons':
-        specifier: workspace:*
-        version: link:../icons
-      '@webstudio-is/react-sdk':
-        specifier: workspace:*
-        version: link:../react-sdk
-      '@webstudio-is/sdk':
-        specifier: workspace:*
-        version: link:../sdk
-      '@webstudio-is/sdk-components-react':
-        specifier: workspace:*
-        version: link:../sdk-components-react
-      change-case:
-        specifier: ^5.4.4
-        version: 5.4.4
-      nanostores:
-        specifier: ^0.11.3
-        version: 0.11.3
-      react-error-boundary:
-        specifier: ^5.0.0
-        version: 5.0.0(react@18.3.0-canary-14898b6a9-20240318)
-      shallow-equal:
-        specifier: ^3.1.0
-        version: 3.1.0
-    devDependencies:
-      '@types/react':
-        specifier: ^18.2.70
-        version: 18.2.79
-      '@types/react-dom':
-        specifier: ^18.2.25
-        version: 18.2.25
-      '@vitest/browser':
-        specifier: 3.1.1
-        version: 3.1.1(msw@2.13.2(@types/node@22.13.10)(typescript@7.0.2))(playwright@1.50.1)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(vitest@3.1.1)
-      '@webstudio-is/css-data':
-        specifier: workspace:*
-        version: link:../css-data
-      '@webstudio-is/design-system':
-        specifier: workspace:*
-        version: link:../design-system
-      '@webstudio-is/generate-arg-types':
-        specifier: workspace:*
-        version: link:../generate-arg-types
-      '@webstudio-is/sdk-cli':
-        specifier: workspace:^
-        version: link:../sdk-cli
-      '@webstudio-is/template':
-        specifier: workspace:*
-        version: link:../template
-      '@webstudio-is/tsconfig':
-        specifier: workspace:*
-        version: link:../tsconfig
-      fast-glob:
-        specifier: ^3.3.2
-        version: 3.3.2
-      playwright:
-        specifier: 1.50.1
-        version: 1.50.1
-      react:
-        specifier: 18.3.0-canary-14898b6a9-20240318
-        version: 18.3.0-canary-14898b6a9-20240318
-      react-dom:
-        specifier: 18.3.0-canary-14898b6a9-20240318
-        version: 18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318)
-      type-fest:
-        specifier: ^4.37.0
-        version: 4.37.0
-      vitest:
-        specifier: 3.1.1
-        version: 3.1.1(@types/debug@4.1.12)(@types/node@22.13.10)(@vitest/browser@3.1.1)(jiti@2.4.2)(jsdom@20.0.3)(lightningcss@1.31.1)(msw@2.13.2(@types/node@22.13.10)(typescript@7.0.2))(tsx@4.19.3)(yaml@2.9.0)
-      zod:
-        specifier: ^4.4.3
-        version: 4.4.3
-
   packages/sdk-components-react:
     dependencies:
       '@react-aria/utils':
@@ -3098,9 +2989,6 @@ importers:
       '@webstudio-is/sdk':
         specifier: workspace:*
         version: link:../sdk
-      '@webstudio-is/sdk-components-animation':
-        specifier: workspace:*
-        version: link:../sdk-components-animation
       '@webstudio-is/sdk-components-react':
         specifier: workspace:*
         version: link:../sdk-components-react
@@ -16676,7 +16564,7 @@ snapshots:
       typescript: 7.0.2
     optional: true
 
-  '@remix-run/dev@2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0)':
+  '@remix-run/dev@2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0)':
     dependencies:
       '@babel/core': 7.26.10
       '@babel/generator': 7.27.0
@@ -16759,7 +16647,7 @@ snapshots:
       - utf-8-validate
       - yaml
 
-  '@remix-run/dev@2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0(@cloudflare/workers-types@4.20240701.0))(yaml@2.9.0)':
+  '@remix-run/dev@2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0(@cloudflare/workers-types@4.20240701.0))(yaml@2.9.0)':
     dependencies:
       '@babel/core': 7.26.10
       '@babel/generator': 7.27.0
@@ -16842,7 +16730,7 @@ snapshots:
       - utf-8-validate
       - yaml
 
-  '@remix-run/dev@2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@7.1.12(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0)(yaml@2.9.0)':
+  '@remix-run/dev@2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@7.1.12(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@4.130.0)(yaml@2.9.0)':
     dependencies:
       '@babel/core': 7.26.10
       '@babel/generator': 7.27.0
@@ -17962,9 +17850,9 @@ snapshots:
       react-dom: 18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318)
       ts-morph: 12.0.0
 
-  '@vercel/remix@2.15.3(@remix-run/dev@2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0))(@remix-run/node@2.16.5(typescript@7.0.2))(@remix-run/server-runtime@2.16.5(typescript@7.0.2))(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)':
+  '@vercel/remix@2.15.3(@remix-run/dev@2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0))(@remix-run/node@2.16.5(typescript@7.0.2))(@remix-run/server-runtime@2.16.5(typescript@7.0.2))(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)':
     dependencies:
-      '@remix-run/dev': 2.16.5(patch_hash=yortwzoeu3uj2blmdikhhw5byy)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0)
+      '@remix-run/dev': 2.16.5(patch_hash=4cpebjvkil5m2zmlrzdosvcmcu)(@remix-run/react@2.16.5(react-dom@18.3.0-canary-14898b6a9-20240318(react@18.3.0-canary-14898b6a9-20240318))(react@18.3.0-canary-14898b6a9-20240318)(typescript@7.0.2))(@remix-run/serve@2.16.5(typescript@7.0.2))(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(typescript@7.0.2)(vite@6.3.4(@types/node@22.13.10)(jiti@2.4.2)(lightningcss@1.31.1)(tsx@4.19.3)(yaml@2.9.0))(wrangler@3.63.2(@cloudflare/workers-types@4.20240718.0))(yaml@2.9.0)
       '@remix-run/node': 2.16.5(typescript@7.0.2)
       '@remix-run/server-runtime': 2.16.5(typescript@7.0.2)
       '@vercel/static-config': 3.0.0

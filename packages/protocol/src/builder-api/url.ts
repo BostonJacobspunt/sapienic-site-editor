@@ -32,7 +32,12 @@ export const parseBuilderUrl = (urlStr: string) => {
   fragments[0] = fragments[0].replace(re, branch ?? "");
 
   const sourceUrl = new URL(url.origin);
-  sourceUrl.protocol = "https";
+  // Sapienic Studio local development serves plain HTTP under *.localhost
+  // (a secure context in browsers); everything else stays HTTPS.
+  sourceUrl.protocol =
+    url.protocol === "http:" && url.hostname.endsWith(".localhost")
+      ? "http"
+      : "https";
   sourceUrl.host = fragments.filter(Boolean).join(".");
 
   return {

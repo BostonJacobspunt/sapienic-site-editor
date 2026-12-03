@@ -42,16 +42,16 @@ export const meta: MetaFunction<typeof loader> = () => {
   const metas: ReturnType<MetaFunction> = [
     {
       name: "title",
-      content: "Webstudio login",
+      content: "Sapienic Studio login",
     },
     {
       name: "description",
-      content: "Log in to Webstudio to start creating websites.",
+      content: "Sign in to Sapienic Studio to edit your website.",
     },
     { name: "robots", content: "index, follow" },
   ];
 
-  metas.push({ title: "Webstudio login" });
+  metas.push({ title: "Sapienic Studio login" });
 
   return metas;
 };

@@ -1,12 +1,13 @@
 import type { WsComponentMeta } from "@webstudio-is/sdk";
 import * as baseMetas from "@webstudio-is/sdk-components-react/metas";
-import * as animationMetas from "@webstudio-is/sdk-components-animation/metas";
 import * as radixMetas from "@webstudio-is/sdk-components-react-radix/metas";
 
 export const baseComponentImportSource =
   "@webstudio-is/sdk-components-react/components";
 export const radixComponentNamespace =
   "@webstudio-is/sdk-components-react-radix";
+// Sapienic Studio: the proprietary animation package is not included. The
+// namespace stays so projects that name it are recognised as unknown components.
 export const animationComponentNamespace =
   "@webstudio-is/sdk-components-animation";
 
@@ -25,11 +26,6 @@ export const componentMetaLibraries: readonly ComponentMetaLibrary[] = [
     namespace: radixComponentNamespace,
     importSource: radixComponentNamespace,
     metas: radixMetas,
-  },
-  {
-    namespace: animationComponentNamespace,
-    importSource: animationComponentNamespace,
-    metas: animationMetas,
   },
 ];
 

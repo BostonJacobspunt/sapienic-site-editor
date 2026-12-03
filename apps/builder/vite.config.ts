@@ -21,6 +21,12 @@ const hasPrivateFolders =
     ignore: ["**/node_modules/**"],
   }).length > 0;
 
+const sapienicDevHost = /^[a-z0-9-]+(\.[a-z0-9-]+)*\.localhost$/.test(
+  process.env.SAPIENIC_DEV_HOST ?? ""
+)
+  ? process.env.SAPIENIC_DEV_HOST
+  : undefined;
+
 const conditions = hasPrivateFolders
   ? ["webstudio-private", "webstudio"]
   : ["webstudio"];
@@ -136,18 +142,30 @@ export default defineConfig(({ mode }) => {
       },
     },
     server: {
-      // Service-to-service OAuth token call requires a specified host for the wstd.dev domain
-      host: "wstd.dev",
+      // Sapienic Studio local development: plain HTTP on loopback, reached as
+      // http://<SAPIENIC_DEV_HOST>:5173 and http://p-<project>.<SAPIENIC_DEV_HOST>:5173
+      // (*.localhost always resolves to this machine). See docs/sapienic-dev.md.
+      ...(sapienicDevHost
+        ? {
+            host: "127.0.0.1",
+            allowedHosts: [`.${sapienicDevHost}`, sapienicDevHost],
+          }
+        : {
+            // Service-to-service OAuth token call requires a specified host for the wstd.dev domain
+            host: "wstd.dev",
+          }),
       proxy: {
         "/collab-relay": {
           target: multiplayerRelayProxyTarget,
           ws: true,
         },
       },
-      https: {
-        key: readFileSync("../../https/privkey.pem"),
-        cert: readFileSync("../../https/fullchain.pem"),
-      },
+      https: sapienicDevHost
+        ? undefined
+        : {
+            key: readFileSync("../../https/privkey.pem"),
+            cert: readFileSync("../../https/fullchain.pem"),
+          },
       cors: ((
         req: IncomingMessage,
         callback: (error: Error | null, options: CorsOptions | null) => void
