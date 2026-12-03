@@ -17,8 +17,7 @@ import { isPage, isPageTemplate } from "@webstudio-is/sdk";
 import { $pages } from "~/shared/sync/data-stores";
 import { $editingPageId, $editingTemplateId } from "~/shared/nano-states";
 
-import { ShareButton } from "~/builder/features/share";
-import { PublishButton } from "~/builder/features/publish";
+import { SapienicPublishButton } from "~/builder/features/sapienic-publish";
 import { SyncStatusDot, SyncStatus } from "~/builder/features/sync-status";
 import { Menu } from "~/builder/features/menu";
 import { BreakpointsContainer } from "~/builder/features/breakpoints";
@@ -168,7 +167,7 @@ type TopbarProps = {
   isUiHidden: boolean;
 };
 
-export const Topbar = ({ project, css, loading, isUiHidden }: TopbarProps) => {
+export const Topbar = ({ css, loading, isUiHidden }: TopbarProps) => {
   const pages = useStore($pages);
   const notifications = useStore($notifications);
   const [isRevealed, setIsRevealed] = useState(false);
@@ -257,8 +256,8 @@ export const Topbar = ({ project, css, loading, isUiHidden }: TopbarProps) => {
             <SyncStatusDot />
             <SyncStatus />
             <BuilderModeDropDown />
-            <ShareButton projectId={project.id} />
-            <PublishButton projectId={project.id} />
+            {/* Sapienic: people and guests are shared from Sapienic, and pages are published through it. */}
+            <SapienicPublishButton />
             <CloneButton />
           </>
         }

@@ -180,16 +180,22 @@ export const createOrLoginWithDev = async (
 };
 
 /** Sapienic Studio: a Sapienic workspace's editor user (see services/sapienic.server.ts). */
+/** A Sapienic workspace's editor user, or (with a name) a Sapienic person's, kept in step with their name. */
 export const createOrLoginWithSapienic = async (
   context: AppContext,
-  email: string
+  email: string,
+  name?: string
 ): Promise<User> =>
-  genericCreateAccount(context, {
-    email,
-    username: "Sapienic workspace",
-    image: "",
-    provider: "sapienic",
-  });
+  genericCreateAccount(
+    context,
+    {
+      email,
+      username: name ?? "Sapienic workspace",
+      image: "",
+      provider: "sapienic",
+    },
+    name !== undefined
+  );
 
 export const userProjectTag = z.object({
   id: z.string(),

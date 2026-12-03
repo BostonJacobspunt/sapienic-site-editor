@@ -1,5 +1,6 @@
 /**
- * POST /rest/sapienic/create — Sapienic creates a workspace's project from data (services/sapienic.server.ts).
+ * POST /rest/sapienic/create — Sapienic creates a workspace's project from data (services/sapienic.server.ts), in
+ * the workspace's editor Workspace, so its people (members) can open it.
  * Body: { workspace_key, title, build: { pages, instances, props, styles, styleSources, styleSourceSelections,
  * breakpoints } } in the editor's own serialized form. The editor's import checks it like any imported bundle.
  */
@@ -12,6 +13,7 @@ import { importPublishedProjectBundle } from "~/services/project-import.server";
 import {
   assertSapienicService,
   contextAsUser,
+  ensureEditorWorkspace,
   ensureWorkspaceUser,
   workspaceKey,
 } from "~/services/sapienic.server";
@@ -45,7 +47,8 @@ export const action = async ({ request }: ActionFunctionArgs) => {
 
   const userId = await ensureWorkspaceUser(request, key);
   const ctx = await contextAsUser(request, userId);
-  const project = await projectApi.create({ title }, ctx);
+  const workspaceId = await ensureEditorWorkspace(ctx, userId);
+  const project = await projectApi.create({ title, workspaceId }, ctx);
   const dev = await loadDevBuildByProjectId(ctx, project.id);
   const bundle = await loadProjectBundleByBuildId(dev.id, ctx);
   const data = {
